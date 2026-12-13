@@ -30,3 +30,9 @@ The main users of this project are:
 - University students.
 - University instructors.
   
+  ## File Sharing
+
+Students can share:
+- Lecture notes.
+- Study resources.
+- Course materials.
