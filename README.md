@@ -24,4 +24,9 @@ We propose a shared cloud space for university course materials.
 - Better organization of course files.
 - Easy sharing and collaboration between students.
 
-  
+  ## File Sharing
+
+Students can share:
+- Lecture notes.
+- Study resources.
+- Course materials.
