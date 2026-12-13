@@ -24,4 +24,9 @@ We propose a shared cloud space for university course materials.
 - Better organization of course files.
 - Easy sharing and collaboration between students.
 
+## Project Users
+
+The main users of this project are:
+- University students.
+- University instructors.
   
