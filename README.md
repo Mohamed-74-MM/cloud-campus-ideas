@@ -1,6 +1,6 @@
 # Cloud Campus Ideas Repository
 
-# Cloud Storage for University Students
+## Cloud Storage for University Students
 
 ## Problem
 University students sometimes have difficulty finding and organizing their course materials.
@@ -19,7 +19,7 @@ We propose a shared cloud space for university course materials.
 - Better organization of course files.
 - Easy sharing and collaboration between students.
 
-## Project Users
+## Target Users
 
 The main users of this project are:
 - University students.
