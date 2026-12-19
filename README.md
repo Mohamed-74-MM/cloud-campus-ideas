@@ -1,5 +1,4 @@
-# cloud-campus-ideas
-Cloud Campus Ideas Repository
+# Cloud Campus Ideas Repository
 
 # Cloud Storage for University Students
 
@@ -15,7 +14,6 @@ We propose a shared cloud space for university course materials.
 - Students can share study materials easily.
 - Instructors can share lecture notes with students.
 
-
 ## Benefits
 - Easy access to study materials from anywhere.
 - Better organization of course files.
@@ -27,7 +25,7 @@ The main users of this project are:
 - University students.
 - University instructors.
   
-  ## File Sharing
+## File Sharing
 
 Students can share:
 - Lecture notes.
