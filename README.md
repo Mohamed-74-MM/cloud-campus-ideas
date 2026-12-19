@@ -15,9 +15,6 @@ We propose a shared cloud space for university course materials.
 - Students can share study materials easily.
 - Instructors can share lecture notes with students.
 
-## Target Users
-- University students.
-- University instructors.
 
 ## Benefits
 - Easy access to study materials from anywhere.
